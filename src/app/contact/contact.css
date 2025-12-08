@@ -1,0 +1,36 @@
+.contact {
+  margin-top: 90px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.star-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.star-divider i {
+  font-size: 22px;
+  margin: 0 15px;
+  color: #000;
+}
+
+.star-divider::before,
+.star-divider::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background-color: #000;
+}
+
+.sub-btn {
+  background-color: #1ABC9C !important;
+  color: #fff;
+  transition: all 0.5s;
+}
+
+.sub-btn:hover {
+    background-color: #037a63 !important;
+}
